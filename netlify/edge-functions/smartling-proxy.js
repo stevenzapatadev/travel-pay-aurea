@@ -1,7 +1,7 @@
 export default async (request) => {
   const url = new URL(request.url);
   const targetHost = "aurea.sl.smartling.com"; // The Smartling CNAME
-  const sourceHost = "smartling-internal-tools.com"; // Host Header
+  const sourceHost = "www.aureajoy.com"; // Host Header
 
   const upstream = new URL(`https://${targetHost}${url.pathname}${url.search}`);
 
