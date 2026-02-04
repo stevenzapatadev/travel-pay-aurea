@@ -8,10 +8,10 @@ export default function HomePage() {
         <header className="text-center mb-12">
           <div className="flex items-center justify-center mb-4">
             <Plane className="h-12 w-12 text-blue-600 mr-3" />
-            <h1 className="text-4xl font-bold text-gray-900">TravelPay</h1>
+            <h1 className="text-4xl font-bold text-gray-900">TravelPay 2.0</h1>
           </div>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Connect travelers with space in their luggage to people who need products delivered from abroad
+            Connect travelers with space in their luggage to people who need products delivered from abroad 2.0
           </p>
         </header>
 
