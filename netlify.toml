@@ -1,0 +1,7 @@
+[[edge_functions]]
+  function = "smartling-proxy"
+  path = "/de/*"
+
+[[edge_functions]]
+  function = "smartling-proxy"
+  path = "/es/*"
